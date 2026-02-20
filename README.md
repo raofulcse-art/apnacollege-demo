@@ -1,5 +1,5 @@
 # apnacollege-demo
-Author- Raoful Haque Dipto
+Author- Raoful Haque Dipto (AIUB)
 <br>
 Department- CSE
 <br>
